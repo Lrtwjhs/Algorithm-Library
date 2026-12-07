@@ -50,7 +50,7 @@ Algorithm-Library/
   <thead>
     <tr>
       <th align="center" valign="middle">题号</th>
-      <th align="center" valign="middle">题目</th>
+      <th align="left" valign="middle">题目</th>
       <th align="center" valign="middle">难度</th>
       <th align="center" valign="middle">C</th>
       <th align="center" valign="middle">Java</th>
@@ -60,7 +60,7 @@ Algorithm-Library/
   <tbody>
     <tr>
       <td align="center" valign="middle">1</td>
-      <td align="center" valign="middle"><a href="LeetCode/1.%20Two%20Sum/Two%20Sum.md">Two Sum</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/1.%20Two%20Sum/Two%20Sum.md">Two Sum</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/1.%20Two%20Sum/Java/">Java</a></td>
@@ -68,7 +68,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">7</td>
-      <td align="center" valign="middle"><a href="LeetCode/7.%20Reverse%20Integer/Reverse%20Integer.md">Reverse Integer</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/7.%20Reverse%20Integer/Reverse%20Integer.md">Reverse Integer</a></td>
       <td align="center" valign="middle">中等</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/7.%20Reverse%20Integer/Java/">Java</a></td>
@@ -76,7 +76,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">9</td>
-      <td align="center" valign="middle"><a href="LeetCode/9.%20Palindrome%20Number/Palindrome%20Number.md">Palindrome Number</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/9.%20Palindrome%20Number/Palindrome%20Number.md">Palindrome Number</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/9.%20Palindrome%20Number/Java/">Java</a></td>
@@ -84,7 +84,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">13</td>
-      <td align="center" valign="middle"><a href="LeetCode/13.%20Roman%20to%20Integer/Roman%20to%20Integer.md">Roman to Integer</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/13.%20Roman%20to%20Integer/Roman%20to%20Integer.md">Roman to Integer</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/13.%20Roman%20to%20Integer/Java/">Java</a></td>
@@ -92,7 +92,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">14</td>
-      <td align="center" valign="middle"><a href="LeetCode/14.%20Longest%20Common%20Prefix/Longest%20Common%20Prefix.md">Longest Common Prefix</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/14.%20Longest%20Common%20Prefix/Longest%20Common%20Prefix.md">Longest Common Prefix</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/14.%20Longest%20Common%20Prefix/Java/">Java</a></td>
@@ -100,7 +100,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">20</td>
-      <td align="center" valign="middle"><a href="LeetCode/20.%20Valid%20Parentheses/Valid%20Parentheses.md">Valid Parentheses</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/20.%20Valid%20Parentheses/Valid%20Parentheses.md">Valid Parentheses</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/20.%20Valid%20Parentheses/Java/">Java</a></td>
@@ -108,7 +108,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">21</td>
-      <td align="center" valign="middle"><a href="LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Merge%20Two%20Sorted%20Lists.md">Merge Two Sorted Lists</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Merge%20Two%20Sorted%20Lists.md">Merge Two Sorted Lists</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Java/">Java</a></td>
@@ -116,7 +116,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">26</td>
-      <td align="center" valign="middle"><a href="LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Remove%20Duplicates%20from%20Sorted%20Array.md">Remove Duplicates from Sorted Array</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Remove%20Duplicates%20from%20Sorted%20Array.md">Remove Duplicates from Sorted Array</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Java/">Java</a></td>
@@ -124,7 +124,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">27</td>
-      <td align="center" valign="middle"><a href="LeetCode/27.%20Remove%20Element/Remove%20Element.md">Remove Element</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/27.%20Remove%20Element/Remove%20Element.md">Remove Element</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/27.%20Remove%20Element/Java/">Java</a></td>
@@ -132,7 +132,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">28</td>
-      <td align="center" valign="middle"><a href="LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String.md">Find the Index of the First Occurrence in a String</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String.md">Find the Index of the First Occurrence in a String</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Java/">Java</a></td>
@@ -140,7 +140,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">35</td>
-      <td align="center" valign="middle"><a href="LeetCode/35.%20Search%20Insert%20Position/Search%20Insert%20Position.md">Search Insert Position</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/35.%20Search%20Insert%20Position/Search%20Insert%20Position.md">Search Insert Position</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/35.%20Search%20Insert%20Position/Java/">Java</a></td>
@@ -148,7 +148,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">38</td>
-      <td align="center" valign="middle"><a href="LeetCode/38.%20Count%20and%20Say/Count%20and%20Say.md">Count and Say</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/38.%20Count%20and%20Say/Count%20and%20Say.md">Count and Say</a></td>
       <td align="center" valign="middle">中等</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/38.%20Count%20and%20Say/Java/">Java</a></td>
@@ -156,7 +156,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">53</td>
-      <td align="center" valign="middle"><a href="LeetCode/53.%20Maximum%20Subarray/Maximum%20Subarray.md">Maximum Subarray</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/53.%20Maximum%20Subarray/Maximum%20Subarray.md">Maximum Subarray</a></td>
       <td align="center" valign="middle">中等</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/53.%20Maximum%20Subarray/Java/">Java</a></td>
@@ -164,7 +164,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">58</td>
-      <td align="center" valign="middle"><a href="LeetCode/58.%20Length%20of%20Last%20Word/Length%20of%20Last%20Word.md">Length of Last Word</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/58.%20Length%20of%20Last%20Word/Length%20of%20Last%20Word.md">Length of Last Word</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/58.%20Length%20of%20Last%20Word/Java/">Java</a></td>
@@ -172,7 +172,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">66</td>
-      <td align="center" valign="middle"><a href="LeetCode/66.%20Plus%20One/Plus%20One.md">Plus One</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/66.%20Plus%20One/Plus%20One.md">Plus One</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/66.%20Plus%20One/Java/">Java</a></td>
@@ -180,7 +180,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">67</td>
-      <td align="center" valign="middle"><a href="LeetCode/67.%20Add%20Binary/Add%20Binary.md">Add Binary</a></td>
+      <td align="left" valign="middle"><a href="LeetCode/67.%20Add%20Binary/Add%20Binary.md">Add Binary</a></td>
       <td align="center" valign="middle">中等</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="LeetCode/67.%20Add%20Binary/Java/">Java</a></td>
@@ -197,7 +197,7 @@ Algorithm-Library/
   <thead>
     <tr>
       <th align="center" valign="middle">题号</th>
-      <th align="center" valign="middle">题目</th>
+      <th align="left" valign="middle">题目</th>
       <th align="center" valign="middle">难度</th>
       <th align="center" valign="middle">C</th>
       <th align="center" valign="middle">Java</th>
@@ -207,7 +207,7 @@ Algorithm-Library/
   <tbody>
     <tr>
       <td align="center" valign="middle">HJ1</td>
-      <td align="center" valign="middle"><a href="Huawei/HJ1%20字符串最后一个单词的长度/HJ1%20字符串最后一个单词的长度.md">字符串最后一个单词的长度</a></td>
+      <td align="left" valign="middle"><a href="Huawei/HJ1%20字符串最后一个单词的长度/HJ1%20字符串最后一个单词的长度.md">字符串最后一个单词的长度</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="Huawei/HJ1%20字符串最后一个单词的长度/Java/">Java</a></td>
@@ -215,7 +215,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">HJ2</td>
-      <td align="center" valign="middle"><a href="Huawei/HJ2%20计算某字符出现次数/HJ2%20计算某字符出现次数.md">计算某字符出现次数</a></td>
+      <td align="left" valign="middle"><a href="Huawei/HJ2%20计算某字符出现次数/HJ2%20计算某字符出现次数.md">计算某字符出现次数</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="Huawei/HJ2%20计算某字符出现次数/Java/">Java</a></td>
@@ -223,7 +223,7 @@ Algorithm-Library/
     </tr>
     <tr>
       <td align="center" valign="middle">HJ3</td>
-      <td align="center" valign="middle"><a href="Huawei/HJ3%20明明的随机数/HJ3%20明明的随机数.md">明明的随机数</a></td>
+      <td align="left" valign="middle"><a href="Huawei/HJ3%20明明的随机数/HJ3%20明明的随机数.md">明明的随机数</a></td>
       <td align="center" valign="middle">简单</td>
       <td align="center" valign="middle">—</td>
       <td align="center" valign="middle"><a href="Huawei/HJ3%20明明的随机数/Java/">Java</a></td>

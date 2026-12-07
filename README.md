@@ -19,7 +19,7 @@
 
 按来源分成两个题库：`LeetCode/` 与 `Huawei/`。每个题目一个独立目录，目录内固定三件东西：
 
-- `题目.md`：题面、难度、来源链接
+- 题面文件以题目标题命名（如 `Two Sum.md`），写的是题目内容、难度与来源链接
 - `C/`、`Java/`、`Python/`：三种语言的实现，同一道题放在各自的目录里
 
 目前 Java 实现已全部就位，C 与 Python 目录已经建好，代码待补。没有构建系统、没有外部依赖，单文件即可阅读与编译。
@@ -30,14 +30,14 @@
 Algorithm-Library/
 ├── LeetCode/
 │   └── 1. Two Sum/
-│       ├── 题目.md
+│       ├── Two Sum.md
 │       ├── C/                     C 实现（待补）
 │       ├── Java/
 │       │   └── Solution.java
 │       └── Python/                Python 实现（待补）
 └── Huawei/
     └── HJ1 字符串最后一个单词的长度/
-        ├── 题目.md
+        ├── HJ1 字符串最后一个单词的长度.md
         ├── C/                     C 实现（待补）
         ├── Java/
         │   ├── 方法一：Scanner 逐个读词（推荐，最简洁）.java
@@ -52,22 +52,22 @@ Algorithm-Library/
 
 | 题号 | 题目 | 难度 | C | Java | Python |
 |---|---|---|---|---|---|
-| 1 | [Two Sum](LeetCode/1.%20Two%20Sum/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/1.%20Two%20Sum/Java/Solution.java) | 待补 |
-| 7 | [Reverse Integer](LeetCode/7.%20Reverse%20Integer/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/7.%20Reverse%20Integer/Java/Solution.java) | 待补 |
-| 9 | [Palindrome Number](LeetCode/9.%20Palindrome%20Number/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/9.%20Palindrome%20Number/Java/Solution.java) | 待补 |
-| 13 | [Roman to Integer](LeetCode/13.%20Roman%20to%20Integer/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/13.%20Roman%20to%20Integer/Java/Solution.java) | 待补 |
-| 14 | [Longest Common Prefix](LeetCode/14.%20Longest%20Common%20Prefix/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/14.%20Longest%20Common%20Prefix/Java/Solution.java) | 待补 |
-| 20 | [Valid Parentheses](LeetCode/20.%20Valid%20Parentheses/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/20.%20Valid%20Parentheses/Java/Solution.java) | 待补 |
-| 21 | [Merge Two Sorted Lists](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Java/Solution.java) | 待补 |
-| 26 | [Remove Duplicates from Sorted Array](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Java/Solution.java) | 待补 |
-| 27 | [Remove Element](LeetCode/27.%20Remove%20Element/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/27.%20Remove%20Element/Java/Solution.java) | 待补 |
-| 28 | [Find the Index of the First Occurrence in a String](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Java/Solution.java) | 待补 |
-| 35 | [Search Insert Position](LeetCode/35.%20Search%20Insert%20Position/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/35.%20Search%20Insert%20Position/Java/Solution.java) | 待补 |
-| 38 | [Count and Say](LeetCode/38.%20Count%20and%20Say/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/38.%20Count%20and%20Say/Java/Solution.java) | 待补 |
-| 53 | [Maximum Subarray](LeetCode/53.%20Maximum%20Subarray/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/53.%20Maximum%20Subarray/Java/Solution.java) | 待补 |
-| 58 | [Length of Last Word](LeetCode/58.%20Length%20of%20Last%20Word/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/58.%20Length%20of%20Last%20Word/Java/Solution.java) | 待补 |
-| 66 | [Plus One](LeetCode/66.%20Plus%20One/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/66.%20Plus%20One/Java/Solution.java) | 待补 |
-| 67 | [Add Binary](LeetCode/67.%20Add%20Binary/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/67.%20Add%20Binary/Java/Solution.java) | 待补 |
+| 1 | [Two Sum](LeetCode/1.%20Two%20Sum/Two%20Sum.md) | 简单 | 待补 | [Solution.java](LeetCode/1.%20Two%20Sum/Java/Solution.java) | 待补 |
+| 7 | [Reverse Integer](LeetCode/7.%20Reverse%20Integer/Reverse%20Integer.md) | 中等 | 待补 | [Solution.java](LeetCode/7.%20Reverse%20Integer/Java/Solution.java) | 待补 |
+| 9 | [Palindrome Number](LeetCode/9.%20Palindrome%20Number/Palindrome%20Number.md) | 简单 | 待补 | [Solution.java](LeetCode/9.%20Palindrome%20Number/Java/Solution.java) | 待补 |
+| 13 | [Roman to Integer](LeetCode/13.%20Roman%20to%20Integer/Roman%20to%20Integer.md) | 简单 | 待补 | [Solution.java](LeetCode/13.%20Roman%20to%20Integer/Java/Solution.java) | 待补 |
+| 14 | [Longest Common Prefix](LeetCode/14.%20Longest%20Common%20Prefix/Longest%20Common%20Prefix.md) | 简单 | 待补 | [Solution.java](LeetCode/14.%20Longest%20Common%20Prefix/Java/Solution.java) | 待补 |
+| 20 | [Valid Parentheses](LeetCode/20.%20Valid%20Parentheses/Valid%20Parentheses.md) | 简单 | 待补 | [Solution.java](LeetCode/20.%20Valid%20Parentheses/Java/Solution.java) | 待补 |
+| 21 | [Merge Two Sorted Lists](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Merge%20Two%20Sorted%20Lists.md) | 简单 | 待补 | [Solution.java](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Java/Solution.java) | 待补 |
+| 26 | [Remove Duplicates from Sorted Array](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Remove%20Duplicates%20from%20Sorted%20Array.md) | 简单 | 待补 | [Solution.java](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Java/Solution.java) | 待补 |
+| 27 | [Remove Element](LeetCode/27.%20Remove%20Element/Remove%20Element.md) | 简单 | 待补 | [Solution.java](LeetCode/27.%20Remove%20Element/Java/Solution.java) | 待补 |
+| 28 | [Find the Index of the First Occurrence in a String](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String.md) | 简单 | 待补 | [Solution.java](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Java/Solution.java) | 待补 |
+| 35 | [Search Insert Position](LeetCode/35.%20Search%20Insert%20Position/Search%20Insert%20Position.md) | 简单 | 待补 | [Solution.java](LeetCode/35.%20Search%20Insert%20Position/Java/Solution.java) | 待补 |
+| 38 | [Count and Say](LeetCode/38.%20Count%20and%20Say/Count%20and%20Say.md) | 中等 | 待补 | [Solution.java](LeetCode/38.%20Count%20and%20Say/Java/Solution.java) | 待补 |
+| 53 | [Maximum Subarray](LeetCode/53.%20Maximum%20Subarray/Maximum%20Subarray.md) | 中等 | 待补 | [Solution.java](LeetCode/53.%20Maximum%20Subarray/Java/Solution.java) | 待补 |
+| 58 | [Length of Last Word](LeetCode/58.%20Length%20of%20Last%20Word/Length%20of%20Last%20Word.md) | 简单 | 待补 | [Solution.java](LeetCode/58.%20Length%20of%20Last%20Word/Java/Solution.java) | 待补 |
+| 66 | [Plus One](LeetCode/66.%20Plus%20One/Plus%20One.md) | 简单 | 待补 | [Solution.java](LeetCode/66.%20Plus%20One/Java/Solution.java) | 待补 |
+| 67 | [Add Binary](LeetCode/67.%20Add%20Binary/Add%20Binary.md) | 中等 | 待补 | [Solution.java](LeetCode/67.%20Add%20Binary/Java/Solution.java) | 待补 |
 
 第 28 题原名为 `Implement strStr()`，LeetCode 改题名后沿用旧解法，Java 方法名仍为 `strStr`。
 
@@ -75,9 +75,9 @@ Algorithm-Library/
 
 | 题目 | 解法数 | 题面 | 代码 |
 |---|---|---|---|
-| HJ1 字符串最后一个单词的长度 | 3 | [题目.md](Huawei/HJ1%20字符串最后一个单词的长度/题目.md) | [Java](Huawei/HJ1%20字符串最后一个单词的长度/Java/) |
-| HJ2 计算某字符出现次数 | 3 | [题目.md](Huawei/HJ2%20计算某字符出现次数/题目.md) | [Java](Huawei/HJ2%20计算某字符出现次数/Java/) |
-| HJ3 明明的随机数 | 3 | [题目.md](Huawei/HJ3%20明明的随机数/题目.md) | [Java](Huawei/HJ3%20明明的随机数/Java/) |
+| HJ1 字符串最后一个单词的长度 | 3 | [题面](Huawei/HJ1%20字符串最后一个单词的长度/HJ1%20字符串最后一个单词的长度.md) | [Java](Huawei/HJ1%20字符串最后一个单词的长度/Java/) |
+| HJ2 计算某字符出现次数 | 3 | [题面](Huawei/HJ2%20计算某字符出现次数/HJ2%20计算某字符出现次数.md) | [Java](Huawei/HJ2%20计算某字符出现次数/Java/) |
+| HJ3 明明的随机数 | 3 | [题面](Huawei/HJ3%20明明的随机数/HJ3%20明明的随机数.md) | [Java](Huawei/HJ3%20明明的随机数/Java/) |
 
 同一题目的解法按 `方法一 / 方法二 / 方法三` 命名，文件名里直接标注了推荐程度与适用场景。
 

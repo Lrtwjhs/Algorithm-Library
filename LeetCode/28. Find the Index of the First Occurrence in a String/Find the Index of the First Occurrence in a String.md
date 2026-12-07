@@ -2,7 +2,6 @@
 
 - 中文标题：找出字符串中第一个匹配项的下标
 - 难度：简单
-- 备注：原题名为 Implement strStr()，Java 方法名仍为 `strStr`。
 - 来源：[LeetCode 28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) · [中文站](https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/)
 
 > 题面版权归 LeetCode 所有，此处仅作学习索引；以原站最新表述为准。

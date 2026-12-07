@@ -189,8 +189,6 @@ Algorithm-Library/
   </tbody>
 </table>
 
-第 28 题原名为 `Implement strStr()`，LeetCode 改题名后沿用旧解法，Java 方法名仍为 `strStr`。
-
 ### 华为机试
 
 <table>

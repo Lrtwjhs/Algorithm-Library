@@ -5,75 +5,98 @@
 <h1 align="center">Algorithm Library</h1>
 
 <p align="center">
-  Java 算法练习题库 · 面试题解与机试解法
+  分平台题库 · 一题一目录 · C / Java / Python 三语言
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8%2B-B07219?logo=openjdk&logoColor=white" alt="Java 8+">
   <img src="https://img.shields.io/badge/LeetCode-16%20%E9%A2%98-FFA116?logo=leetcode&logoColor=white" alt="LeetCode 16">
   <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-3%20%E9%A2%98-B03A2E" alt="华为机试 3 题">
-  <img src="https://img.shields.io/badge/%E6%9E%84%E5%BB%BA-%E6%97%A0%E9%9C%80-3F6C5B" alt="无需构建">
+  <img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-C%20%2F%20Java%20%2F%20Python-3F6C5B" alt="C / Java / Python">
 </p>
 
 ## 一、这是什么
 
-这是一个纯 Java 的算法练习仓库，按来源分为两部分：
+按来源分成两个题库：`LeetCode/` 与 `Huawei/`。每个题目一个独立目录，目录内固定三件东西：
 
-- **LeetCode**：按题号整理的单文件题解，统一 `Solution` 类，适合面试前快速回顾
-- **Huawei**：华为机试真题，同一题目保留多种解法，从「机试推荐」到「面试手写」各有取舍
+- `题目.md`：题面、难度、来源链接
+- `C/`、`Java/`、`Python/`：三种语言的实现，同一道题放在各自的目录里
 
-没有构建系统、没有外部依赖，每个 `.java` 文件都可以单独阅读、单独编译。
+目前 Java 实现已全部就位，C 与 Python 目录已经建好，代码待补。没有构建系统、没有外部依赖，单文件即可阅读与编译。
 
-## 二、题解索引
+## 二、目录结构
+
+```
+Algorithm-Library/
+├── LeetCode/
+│   └── 1. Two Sum/
+│       ├── 题目.md
+│       ├── C/                     C 实现（待补）
+│       ├── Java/
+│       │   └── Solution.java
+│       └── Python/                Python 实现（待补）
+└── Huawei/
+    └── HJ1 字符串最后一个单词的长度/
+        ├── 题目.md
+        ├── C/                     C 实现（待补）
+        ├── Java/
+        │   ├── 方法一：Scanner 逐个读词（推荐，最简洁）.java
+        │   ├── 方法二：整行读取 + 字符串处理.java
+        │   └── 方法三：从后往前扫描（面试时经常被要求的手写方式）.java
+        └── Python/                Python 实现（待补）
+```
+
+## 三、题解索引
 
 ### LeetCode（16 题）
 
-| 题号 | 题目 |
-|---|---|
-| 1 | Two Sum |
-| 7 | Reverse Integer |
-| 9 | Palindrome Number |
-| 13 | Roman to Integer |
-| 14 | Longest Common Prefix |
-| 20 | Valid Parentheses |
-| 21 | Merge Two Sorted Lists |
-| 26 | Remove Duplicates from Sorted Array |
-| 27 | Remove Element |
-| 28 | Implement strStr() |
-| 35 | Search Insert Position |
-| 38 | Count and Say |
-| 53 | Maximum Subarray |
-| 58 | Length of Last Word |
-| 66 | Plus One |
-| 67 | Add Binary |
+| 题号 | 题目 | 难度 | C | Java | Python |
+|---|---|---|---|---|---|
+| 1 | [Two Sum](LeetCode/1.%20Two%20Sum/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/1.%20Two%20Sum/Java/Solution.java) | 待补 |
+| 7 | [Reverse Integer](LeetCode/7.%20Reverse%20Integer/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/7.%20Reverse%20Integer/Java/Solution.java) | 待补 |
+| 9 | [Palindrome Number](LeetCode/9.%20Palindrome%20Number/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/9.%20Palindrome%20Number/Java/Solution.java) | 待补 |
+| 13 | [Roman to Integer](LeetCode/13.%20Roman%20to%20Integer/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/13.%20Roman%20to%20Integer/Java/Solution.java) | 待补 |
+| 14 | [Longest Common Prefix](LeetCode/14.%20Longest%20Common%20Prefix/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/14.%20Longest%20Common%20Prefix/Java/Solution.java) | 待补 |
+| 20 | [Valid Parentheses](LeetCode/20.%20Valid%20Parentheses/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/20.%20Valid%20Parentheses/Java/Solution.java) | 待补 |
+| 21 | [Merge Two Sorted Lists](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/21.%20Merge%20Two%20Sorted%20Lists/Java/Solution.java) | 待补 |
+| 26 | [Remove Duplicates from Sorted Array](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/26.%20Remove%20Duplicates%20from%20Sorted%20Array/Java/Solution.java) | 待补 |
+| 27 | [Remove Element](LeetCode/27.%20Remove%20Element/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/27.%20Remove%20Element/Java/Solution.java) | 待补 |
+| 28 | [Find the Index of the First Occurrence in a String](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/28.%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/Java/Solution.java) | 待补 |
+| 35 | [Search Insert Position](LeetCode/35.%20Search%20Insert%20Position/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/35.%20Search%20Insert%20Position/Java/Solution.java) | 待补 |
+| 38 | [Count and Say](LeetCode/38.%20Count%20and%20Say/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/38.%20Count%20and%20Say/Java/Solution.java) | 待补 |
+| 53 | [Maximum Subarray](LeetCode/53.%20Maximum%20Subarray/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/53.%20Maximum%20Subarray/Java/Solution.java) | 待补 |
+| 58 | [Length of Last Word](LeetCode/58.%20Length%20of%20Last%20Word/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/58.%20Length%20of%20Last%20Word/Java/Solution.java) | 待补 |
+| 66 | [Plus One](LeetCode/66.%20Plus%20One/题目.md) | 简单 | 待补 | [Solution.java](LeetCode/66.%20Plus%20One/Java/Solution.java) | 待补 |
+| 67 | [Add Binary](LeetCode/67.%20Add%20Binary/题目.md) | 中等 | 待补 | [Solution.java](LeetCode/67.%20Add%20Binary/Java/Solution.java) | 待补 |
 
-文件命名为 `题号. 英文标题.java`，例如 `53. Maximum Subarray.java`，正文是可直接提交的 `Solution` 类。
+第 28 题原名为 `Implement strStr()`，LeetCode 改题名后沿用旧解法，Java 方法名仍为 `strStr`。
 
 ### 华为机试（3 题 / 9 份解法）
 
-| 题目 | 解法数 | 说明 |
-|---|---|---|
-| HJ1 字符串最后一个单词的长度 | 3 | Scanner 逐个读词、整行读取、从后往前扫描 |
-| HJ2 计算某字符出现次数 | 3 | 逐字符遍历、统一转小写后计数、Java 8 Stream |
-| HJ3 明明的随机数 | 3 | boolean 桶、TreeSet、数组排序去重 |
+| 题目 | 解法数 | 题面 | 代码 |
+|---|---|---|---|
+| HJ1 字符串最后一个单词的长度 | 3 | [题目.md](Huawei/HJ1%20字符串最后一个单词的长度/题目.md) | [Java](Huawei/HJ1%20字符串最后一个单词的长度/Java/) |
+| HJ2 计算某字符出现次数 | 3 | [题目.md](Huawei/HJ2%20计算某字符出现次数/题目.md) | [Java](Huawei/HJ2%20计算某字符出现次数/Java/) |
+| HJ3 明明的随机数 | 3 | [题目.md](Huawei/HJ3%20明明的随机数/题目.md) | [Java](Huawei/HJ3%20明明的随机数/Java/) |
 
 同一题目的解法按 `方法一 / 方法二 / 方法三` 命名，文件名里直接标注了推荐程度与适用场景。
 
-## 三、代码约定
+## 四、代码约定
 
-- **LeetCode**：`public class Solution`，只保留方法实现，不做输入输出
+- **LeetCode**：`class Solution`，只保留方法实现，不做输入输出
 - **华为机试**：`public class Main` + `main` 方法，面向 stdin / stdout
-- 每个文件顶部注明创建者、日期与题目链接（LeetCode 部分）
+- 同一题的不同语言实现互不影响，放在各自的 `C/`、`Java/`、`Python/` 目录
+- 每个 `.java` 文件顶部注明创建者、日期与题目链接
 - 不引入工具类与框架，保持单文件可读
 
-## 四、如何运行
+## 五、如何运行
 
 ### 华为机试
 
-文件里有 `main`，编译后直接跑：
+Java 实现位于 `Java/` 子目录，文件里有 `main`：
 
 ```bash
-cd "Huawei/HJ1 字符串最后一个单词的长度"
+cd "Huawei/HJ1 字符串最后一个单词的长度/Java"
 javac "方法一：Scanner 逐个读词（推荐，最简洁）.java"
 java Main
 ```
@@ -82,7 +105,7 @@ java Main
 
 ### LeetCode
 
-文件里只有 `Solution` 类，没有 `main`：
+`Java/Solution.java` 里只有 `Solution` 类，没有 `main`：
 
 1. 用 IntelliJ IDEA 打开单个文件
 2. 在测试类或临时 `main` 中构造输入并调用对应方法
@@ -90,24 +113,11 @@ java Main
 
 JDK 8 及以上即可（其中一版 HJ2 解法用到了 Stream）。
 
-## 五、目录结构
-
-```
-Algorithm-Library/
-├── LeetCode/                  LeetCode 单文件题解（16 题）
-│   ├── 1. Two Sum.java
-│   ├── 53. Maximum Subarray.java
-│   └── ...
-└── Huawei/                    华为机试（3 题，每题 2~3 种解法）
-    ├── HJ1 字符串最后一个单词的长度/
-    ├── HJ2 计算某字符出现次数/
-    └── HJ3 明明的随机数/
-```
-
 ## 六、说明
 
+- LeetCode 题面从 leetcode.com 抓取英文原文，版权归 LeetCode 所有，仅作学习索引，以原站最新表述为准
+- 华为题面来自公开机试题整理，中文表述
 - 题目会持续补充，解法优先保证「能讲清楚」，其次才是代码长度
-- 同一题的多份解法不是凑数：分别对应机试、面试手写与工程写法，便于对比取舍
 - 仓库没有引入测试框架，验证以「本地编译 + 手动用例」为主
 
 ---

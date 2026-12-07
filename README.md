@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/banner.png" alt="Algorithm Library" width="100%">
+  <img src="docs/screenshots/banner.png?v=34389f39" alt="Algorithm Library" width="100%">
 </p>
 
 <h1 align="center">Algorithm Library</h1>
@@ -10,8 +10,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8%2B-B07219?logo=openjdk&logoColor=white" alt="Java 8+">
-  <img src="https://img.shields.io/badge/LeetCode-16%20%E9%A2%98-FFA116?logo=leetcode&logoColor=white" alt="LeetCode 16">
-  <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-3%20%E9%A2%98-B03A2E" alt="华为机试 3 题">
+  <img src="https://img.shields.io/badge/LeetCode-%E9%A2%98%E8%A7%A3-FFA116?logo=leetcode&logoColor=white" alt="LeetCode 题解">
+  <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-%E9%A2%98%E8%A7%A3-B03A2E" alt="华为机试题解">
   <img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-C%20%2F%20Java%20%2F%20Python-3F6C5B" alt="C / Java / Python">
 </p>
 
@@ -48,7 +48,7 @@ Algorithm-Library/
 
 ## 三、题解索引
 
-### LeetCode（16 题）
+### LeetCode 题解
 
 | 题号 | 题目 | 难度 | C | Java | Python |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Algorithm-Library/
 
 第 28 题原名为 `Implement strStr()`，LeetCode 改题名后沿用旧解法，Java 方法名仍为 `strStr`。
 
-### 华为机试（3 题 / 9 份解法）
+### 华为机试
 
 | 题目 | 解法数 | 题面 | 代码 |
 |---|---|---|---|

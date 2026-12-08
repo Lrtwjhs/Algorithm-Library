@@ -2155,6 +2155,14 @@ Algorithm-Library/
 <td align="center" valign="middle">—</td>
     </tr>
     <tr>
+      <td align="center" valign="middle">1095</td>
+      <td align="left" valign="middle"><a href="LeetCode/1095.%20Find%20in%20Mountain%20Array/1095.%20Find%20in%20Mountain%20Array.md">Find in Mountain Array</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
       <td align="center" valign="middle">1143</td>
       <td align="left" valign="middle"><a href="LeetCode/1143.%20Longest%20Common%20Subsequence/1143.%20Longest%20Common%20Subsequence.md">Longest Common Subsequence</a></td>
       <td align="center" valign="middle">中等</td>
@@ -2293,6 +2301,14 @@ Algorithm-Library/
     <tr>
       <td align="center" valign="middle">剑指 Offer 34</td>
       <td align="left" valign="middle"><a href="LeetCode/%E5%89%91%E6%8C%87%20Offer%2034.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E5%92%8C%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E8%B7%AF%E5%BE%84/%E5%89%91%E6%8C%87%20Offer%2034.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E5%92%8C%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E8%B7%AF%E5%BE%84.md">二叉树中和为目标值的路径</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">剑指 Offer 35</td>
+      <td align="left" valign="middle"><a href="LeetCode/%E5%89%91%E6%8C%87%20Offer%2035.%20%E9%9A%8F%E6%9C%BA%E9%93%BE%E8%A1%A8%E7%9A%84%E5%A4%8D%E5%88%B6/%E5%89%91%E6%8C%87%20Offer%2035.%20%E9%9A%8F%E6%9C%BA%E9%93%BE%E8%A1%A8%E7%9A%84%E5%A4%8D%E5%88%B6.md">随机链表的复制</a></td>
       <td align="center" valign="middle">中等</td>
 <td align="center" valign="middle">—</td>
 <td align="center" valign="middle">—</td>

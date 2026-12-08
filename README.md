@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8%2B-B07219?logo=openjdk&logoColor=white" alt="Java 8+">
-  <img src="https://img.shields.io/badge/LeetCode-%E9%A2%98%E8%A7%A3-FFA116?logo=leetcode&logoColor=white" alt="LeetCode 题解">
+  <img src="https://img.shields.io/badge/LeetCode-%E7%BB%8F%E5%85%B8-FFA116?logo=leetcode&logoColor=white" alt="LeetCode经典">
   <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-%E9%A2%98%E8%A7%A3-B03A2E" alt="华为机试题解">
   <img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-C%20%2F%20Java%20%2F%20Python-3F6C5B" alt="C / Java / Python">
 </p>
@@ -44,7 +44,7 @@ Algorithm-Library/
 
 ## 三、题解索引
 
-### LeetCode 题解
+### LeetCode经典
 
 <table>
   <thead>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/banner.png?v=34389f39" alt="Algorithm Library" width="100%">
+  <img src="docs/screenshots/banner.png?v=sf125" alt="Algorithm Library" width="100%">
 </p>
 
 <h1 align="center">Algorithm Library</h1>
@@ -11,13 +11,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8%2B-B07219?logo=openjdk&logoColor=white" alt="Java 8+">
   <img src="https://img.shields.io/badge/LeetCode-%E7%BB%8F%E5%85%B8-FFA116?logo=leetcode&logoColor=white" alt="LeetCode经典">
+  <img src="https://img.shields.io/badge/%E5%89%91%E6%8C%87%20Offer-125%20%E9%A2%98-6B5B95" alt="剑指 Offer 125 题">
   <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-%E9%A2%98%E8%A7%A3-B03A2E" alt="华为机试题解">
   <img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-C%20%2F%20Java%20%2F%20Python-3F6C5B" alt="C / Java / Python">
 </p>
 
 ## 一、这是什么
 
-按来源分成两个题库：`LeetCode/` 与 `Huawei/`。每个题目一个独立目录，目录内固定三件东西：
+按来源分成三个题库：`LeetCode/`、`SwordFingerOffer/` 与 `Huawei/`。每个题目一个独立目录，目录内固定三件东西：
 
 - 题面文件以题目标题命名（如 `Two Sum.md`），写的是题目内容、难度与来源链接
 - `C/`、`Java/`、`Python/`：三种语言的实现，同一道题放在各自的目录里
@@ -34,6 +35,19 @@ Algorithm-Library/
 │       ├── C/
 │       ├── Java/
 │       └── Python/
+├── SwordFingerOffer/
+│   ├── Classic/
+│   │   └── LCR 120. 寻找文件副本/
+│   │       ├── LCR 120. 寻找文件副本.md
+│   │       ├── C/
+│   │       ├── Java/
+│   │       └── Python/
+│   └── Special/
+│       └── LCR 001. 两数相除/
+│           ├── LCR 001. 两数相除.md
+│           ├── C/
+│           ├── Java/
+│           └── Python/
 └── Huawei/
     └── HJ1 字符串最后一个单词的长度/
         ├── HJ1 字符串最后一个单词的长度.md
@@ -2461,6 +2475,1040 @@ Algorithm-Library/
   </tbody>
 </table>
 
+### 剑指 Offer（经典 75 题）
+
+<table>
+  <thead>
+    <tr>
+      <th align="center" valign="middle">题号</th>
+      <th align="left" valign="middle">题目</th>
+      <th align="center" valign="middle">难度</th>
+      <th align="center" valign="middle">C</th>
+      <th align="center" valign="middle">Java</th>
+      <th align="center" valign="middle">Python</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">LCR 120</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20120.%20%E5%AF%BB%E6%89%BE%E6%96%87%E4%BB%B6%E5%89%AF%E6%9C%AC/LCR%20120.%20%E5%AF%BB%E6%89%BE%E6%96%87%E4%BB%B6%E5%89%AF%E6%9C%AC.md">寻找文件副本</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 121</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20121.%20%E5%AF%BB%E6%89%BE%E7%9B%AE%E6%A0%87%E5%80%BC%20-%20%E4%BA%8C%E7%BB%B4%E6%95%B0%E7%BB%84/LCR%20121.%20%E5%AF%BB%E6%89%BE%E7%9B%AE%E6%A0%87%E5%80%BC%20-%20%E4%BA%8C%E7%BB%B4%E6%95%B0%E7%BB%84.md">寻找目标值 - 二维数组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 122</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20122.%20%E8%B7%AF%E5%BE%84%E5%8A%A0%E5%AF%86/LCR%20122.%20%E8%B7%AF%E5%BE%84%E5%8A%A0%E5%AF%86.md">路径加密</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 123</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20123.%20%E5%9B%BE%E4%B9%A6%E6%95%B4%E7%90%86%20I/LCR%20123.%20%E5%9B%BE%E4%B9%A6%E6%95%B4%E7%90%86%20I.md">图书整理 I</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 124</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20124.%20%E6%8E%A8%E7%90%86%E4%BA%8C%E5%8F%89%E6%A0%91/LCR%20124.%20%E6%8E%A8%E7%90%86%E4%BA%8C%E5%8F%89%E6%A0%91.md">推理二叉树</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 125</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20125.%20%E5%9B%BE%E4%B9%A6%E6%95%B4%E7%90%86%20II/LCR%20125.%20%E5%9B%BE%E4%B9%A6%E6%95%B4%E7%90%86%20II.md">图书整理 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 126</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20126.%20%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B0/LCR%20126.%20%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B0.md">斐波那契数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 127</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20127.%20%E8%B7%B3%E8%B7%83%E8%AE%AD%E7%BB%83/LCR%20127.%20%E8%B7%B3%E8%B7%83%E8%AE%AD%E7%BB%83.md">跳跃训练</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 128</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20128.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20I/LCR%20128.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20I.md">库存管理 I</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 129</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20129.%20%E5%AD%97%E6%AF%8D%E8%BF%B7%E5%AE%AB/LCR%20129.%20%E5%AD%97%E6%AF%8D%E8%BF%B7%E5%AE%AB.md">字母迷宫</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 130</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20130.%20%E8%A1%A3%E6%A9%B1%E6%95%B4%E7%90%86/LCR%20130.%20%E8%A1%A3%E6%A9%B1%E6%95%B4%E7%90%86.md">衣橱整理</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 131</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20131.%20%E7%A0%8D%E7%AB%B9%E5%AD%90%20I/LCR%20131.%20%E7%A0%8D%E7%AB%B9%E5%AD%90%20I.md">砍竹子 I</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 132</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20132.%20%E7%A0%8D%E7%AB%B9%E5%AD%90%20II/LCR%20132.%20%E7%A0%8D%E7%AB%B9%E5%AD%90%20II.md">砍竹子 II</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 133</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20133.%20%E4%BD%8D%201%20%E7%9A%84%E4%B8%AA%E6%95%B0/LCR%20133.%20%E4%BD%8D%201%20%E7%9A%84%E4%B8%AA%E6%95%B0.md">位 1 的个数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 134</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20134.%20Pow(x%2C%20n)/LCR%20134.%20Pow(x%2C%20n).md">Pow(x, n)</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 135</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20135.%20%E6%8A%A5%E6%95%B0/LCR%20135.%20%E6%8A%A5%E6%95%B0.md">报数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 136</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20136.%20%E5%88%A0%E9%99%A4%E9%93%BE%E8%A1%A8%E7%9A%84%E8%8A%82%E7%82%B9/LCR%20136.%20%E5%88%A0%E9%99%A4%E9%93%BE%E8%A1%A8%E7%9A%84%E8%8A%82%E7%82%B9.md">删除链表的节点</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 137</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20137.%20%E6%A8%A1%E7%B3%8A%E6%90%9C%E7%B4%A2%E9%AA%8C%E8%AF%81/LCR%20137.%20%E6%A8%A1%E7%B3%8A%E6%90%9C%E7%B4%A2%E9%AA%8C%E8%AF%81.md">模糊搜索验证</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 138</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20138.%20%E6%9C%89%E6%95%88%E6%95%B0%E5%AD%97/LCR%20138.%20%E6%9C%89%E6%95%88%E6%95%B0%E5%AD%97.md">有效数字</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 139</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20139.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20I/LCR%20139.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20I.md">训练计划 I</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 140</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20140.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20II/LCR%20140.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20II.md">训练计划 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 141</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20141.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20III/LCR%20141.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20III.md">训练计划 III</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 142</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20142.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20IV/LCR%20142.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20IV.md">训练计划 IV</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 143</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20143.%20%E5%AD%90%E7%BB%93%E6%9E%84%E5%88%A4%E6%96%AD/LCR%20143.%20%E5%AD%90%E7%BB%93%E6%9E%84%E5%88%A4%E6%96%AD.md">子结构判断</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 144</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20144.%20%E7%BF%BB%E8%BD%AC%E4%BA%8C%E5%8F%89%E6%A0%91/LCR%20144.%20%E7%BF%BB%E8%BD%AC%E4%BA%8C%E5%8F%89%E6%A0%91.md">翻转二叉树</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 145</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20145.%20%E5%88%A4%E6%96%AD%E5%AF%B9%E7%A7%B0%E4%BA%8C%E5%8F%89%E6%A0%91/LCR%20145.%20%E5%88%A4%E6%96%AD%E5%AF%B9%E7%A7%B0%E4%BA%8C%E5%8F%89%E6%A0%91.md">判断对称二叉树</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 146</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20146.%20%E8%9E%BA%E6%97%8B%E9%81%8D%E5%8E%86%E4%BA%8C%E7%BB%B4%E6%95%B0%E7%BB%84/LCR%20146.%20%E8%9E%BA%E6%97%8B%E9%81%8D%E5%8E%86%E4%BA%8C%E7%BB%B4%E6%95%B0%E7%BB%84.md">螺旋遍历二维数组</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 147</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20147.%20%E6%9C%80%E5%B0%8F%E6%A0%88/LCR%20147.%20%E6%9C%80%E5%B0%8F%E6%A0%88.md">最小栈</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 148</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20148.%20%E9%AA%8C%E8%AF%81%E5%9B%BE%E4%B9%A6%E5%8F%96%E5%87%BA%E9%A1%BA%E5%BA%8F/LCR%20148.%20%E9%AA%8C%E8%AF%81%E5%9B%BE%E4%B9%A6%E5%8F%96%E5%87%BA%E9%A1%BA%E5%BA%8F.md">验证图书取出顺序</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 149</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20149.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20I/LCR%20149.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20I.md">彩灯装饰记录 I</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 150</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20150.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20II/LCR%20150.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20II.md">彩灯装饰记录 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 151</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20151.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20III/LCR%20151.%20%E5%BD%A9%E7%81%AF%E8%A3%85%E9%A5%B0%E8%AE%B0%E5%BD%95%20III.md">彩灯装饰记录 III</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 152</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20152.%20%E9%AA%8C%E8%AF%81%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E7%9A%84%E5%90%8E%E5%BA%8F%E9%81%8D%E5%8E%86%E5%BA%8F%E5%88%97/LCR%20152.%20%E9%AA%8C%E8%AF%81%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E7%9A%84%E5%90%8E%E5%BA%8F%E9%81%8D%E5%8E%86%E5%BA%8F%E5%88%97.md">验证二叉搜索树的后序遍历序列</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 153</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20153.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E5%92%8C%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E8%B7%AF%E5%BE%84/LCR%20153.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E4%B8%AD%E5%92%8C%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E8%B7%AF%E5%BE%84.md">二叉树中和为目标值的路径</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 154</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20154.%20%E5%A4%8D%E6%9D%82%E9%93%BE%E8%A1%A8%E7%9A%84%E5%A4%8D%E5%88%B6/LCR%20154.%20%E5%A4%8D%E6%9D%82%E9%93%BE%E8%A1%A8%E7%9A%84%E5%A4%8D%E5%88%B6.md">复杂链表的复制</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 155</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20155.%20%E5%B0%86%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E8%BD%AC%E5%8C%96%E4%B8%BA%E6%8E%92%E5%BA%8F%E7%9A%84%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8/LCR%20155.%20%E5%B0%86%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E8%BD%AC%E5%8C%96%E4%B8%BA%E6%8E%92%E5%BA%8F%E7%9A%84%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8.md">将二叉搜索树转化为排序的双向链表</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 156</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20156.%20%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8E%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%BA%8C%E5%8F%89%E6%A0%91/LCR%20156.%20%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8E%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%BA%8C%E5%8F%89%E6%A0%91.md">序列化与反序列化二叉树</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 157</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20157.%20%E5%A5%97%E9%A4%90%E5%86%85%E5%95%86%E5%93%81%E7%9A%84%E6%8E%92%E5%88%97%E9%A1%BA%E5%BA%8F/LCR%20157.%20%E5%A5%97%E9%A4%90%E5%86%85%E5%95%86%E5%93%81%E7%9A%84%E6%8E%92%E5%88%97%E9%A1%BA%E5%BA%8F.md">套餐内商品的排列顺序</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 158</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20158.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20II/LCR%20158.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20II.md">库存管理 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 159</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20159.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20III/LCR%20159.%20%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%20III.md">库存管理 III</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 160</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20160.%20%E6%95%B0%E6%8D%AE%E6%B5%81%E4%B8%AD%E7%9A%84%E4%B8%AD%E4%BD%8D%E6%95%B0/LCR%20160.%20%E6%95%B0%E6%8D%AE%E6%B5%81%E4%B8%AD%E7%9A%84%E4%B8%AD%E4%BD%8D%E6%95%B0.md">数据流中的中位数</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 161</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20161.%20%E8%BF%9E%E7%BB%AD%E5%A4%A9%E6%95%B0%E7%9A%84%E6%9C%80%E9%AB%98%E9%94%80%E5%94%AE%E9%A2%9D/LCR%20161.%20%E8%BF%9E%E7%BB%AD%E5%A4%A9%E6%95%B0%E7%9A%84%E6%9C%80%E9%AB%98%E9%94%80%E5%94%AE%E9%A2%9D.md">连续天数的最高销售额</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 162</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20162.%20%E6%95%B0%E5%AD%97%201%20%E7%9A%84%E4%B8%AA%E6%95%B0/LCR%20162.%20%E6%95%B0%E5%AD%97%201%20%E7%9A%84%E4%B8%AA%E6%95%B0.md">数字 1 的个数</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 163</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20163.%20%E6%89%BE%E5%88%B0%E7%AC%AC%20k%20%E4%BD%8D%E6%95%B0%E5%AD%97/LCR%20163.%20%E6%89%BE%E5%88%B0%E7%AC%AC%20k%20%E4%BD%8D%E6%95%B0%E5%AD%97.md">找到第 k 位数字</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 164</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20164.%20%E7%A0%B4%E8%A7%A3%E9%97%AF%E5%85%B3%E5%AF%86%E7%A0%81/LCR%20164.%20%E7%A0%B4%E8%A7%A3%E9%97%AF%E5%85%B3%E5%AF%86%E7%A0%81.md">破解闯关密码</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 165</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20165.%20%E8%A7%A3%E5%AF%86%E6%95%B0%E5%AD%97/LCR%20165.%20%E8%A7%A3%E5%AF%86%E6%95%B0%E5%AD%97.md">解密数字</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 166</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20166.%20%E7%8F%A0%E5%AE%9D%E7%9A%84%E6%9C%80%E9%AB%98%E4%BB%B7%E5%80%BC/LCR%20166.%20%E7%8F%A0%E5%AE%9D%E7%9A%84%E6%9C%80%E9%AB%98%E4%BB%B7%E5%80%BC.md">珠宝的最高价值</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 167</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20167.%20%E6%8B%9B%E5%BC%8F%E6%8B%86%E8%A7%A3%20I/LCR%20167.%20%E6%8B%9B%E5%BC%8F%E6%8B%86%E8%A7%A3%20I.md">招式拆解 I</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 168</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20168.%20%E4%B8%91%E6%95%B0/LCR%20168.%20%E4%B8%91%E6%95%B0.md">丑数</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 169</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20169.%20%E6%8B%9B%E5%BC%8F%E6%8B%86%E8%A7%A3%20II/LCR%20169.%20%E6%8B%9B%E5%BC%8F%E6%8B%86%E8%A7%A3%20II.md">招式拆解 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 170</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20170.%20%E4%BA%A4%E6%98%93%E9%80%86%E5%BA%8F%E5%AF%B9%E7%9A%84%E6%80%BB%E6%95%B0/LCR%20170.%20%E4%BA%A4%E6%98%93%E9%80%86%E5%BA%8F%E5%AF%B9%E7%9A%84%E6%80%BB%E6%95%B0.md">交易逆序对的总数</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 171</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20171.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20V/LCR%20171.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20V.md">训练计划 V</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 172</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20172.%20%E7%BB%9F%E8%AE%A1%E7%9B%AE%E6%A0%87%E6%88%90%E7%BB%A9%E7%9A%84%E5%87%BA%E7%8E%B0%E6%AC%A1%E6%95%B0/LCR%20172.%20%E7%BB%9F%E8%AE%A1%E7%9B%AE%E6%A0%87%E6%88%90%E7%BB%A9%E7%9A%84%E5%87%BA%E7%8E%B0%E6%AC%A1%E6%95%B0.md">统计目标成绩的出现次数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 173</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20173.%20%E7%82%B9%E5%90%8D/LCR%20173.%20%E7%82%B9%E5%90%8D.md">点名</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 174</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20174.%20%E5%AF%BB%E6%89%BE%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E4%B8%AD%E7%9A%84%E7%9B%AE%E6%A0%87%E8%8A%82%E7%82%B9/LCR%20174.%20%E5%AF%BB%E6%89%BE%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E4%B8%AD%E7%9A%84%E7%9B%AE%E6%A0%87%E8%8A%82%E7%82%B9.md">寻找二叉搜索树中的目标节点</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 175</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20175.%20%E8%AE%A1%E7%AE%97%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%B7%B1%E5%BA%A6/LCR%20175.%20%E8%AE%A1%E7%AE%97%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%B7%B1%E5%BA%A6.md">计算二叉树的深度</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 176</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20176.%20%E5%88%A4%E6%96%AD%E6%98%AF%E5%90%A6%E4%B8%BA%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91/LCR%20176.%20%E5%88%A4%E6%96%AD%E6%98%AF%E5%90%A6%E4%B8%BA%E5%B9%B3%E8%A1%A1%E4%BA%8C%E5%8F%89%E6%A0%91.md">判断是否为平衡二叉树</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 177</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20177.%20%E6%92%9E%E8%89%B2%E6%90%AD%E9%85%8D/LCR%20177.%20%E6%92%9E%E8%89%B2%E6%90%AD%E9%85%8D.md">撞色搭配</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 178</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20178.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20VI/LCR%20178.%20%E8%AE%AD%E7%BB%83%E8%AE%A1%E5%88%92%20VI.md">训练计划 VI</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 179</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20179.%20%E6%9F%A5%E6%89%BE%E6%80%BB%E4%BB%B7%E6%A0%BC%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%95%86%E5%93%81/LCR%20179.%20%E6%9F%A5%E6%89%BE%E6%80%BB%E4%BB%B7%E6%A0%BC%E4%B8%BA%E7%9B%AE%E6%A0%87%E5%80%BC%E7%9A%84%E4%B8%A4%E4%B8%AA%E5%95%86%E5%93%81.md">查找总价格为目标值的两个商品</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 180</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20180.%20%E6%96%87%E4%BB%B6%E7%BB%84%E5%90%88/LCR%20180.%20%E6%96%87%E4%BB%B6%E7%BB%84%E5%90%88.md">文件组合</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 181</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20181.%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E7%9A%84%E5%8D%95%E8%AF%8D%E5%8F%8D%E8%BD%AC/LCR%20181.%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E7%9A%84%E5%8D%95%E8%AF%8D%E5%8F%8D%E8%BD%AC.md">字符串中的单词反转</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 182</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20182.%20%E5%8A%A8%E6%80%81%E5%8F%A3%E4%BB%A4/LCR%20182.%20%E5%8A%A8%E6%80%81%E5%8F%A3%E4%BB%A4.md">动态口令</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 183</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20183.%20%E6%9C%9B%E8%BF%9C%E9%95%9C%E4%B8%AD%E6%9C%80%E9%AB%98%E7%9A%84%E6%B5%B7%E6%8B%94/LCR%20183.%20%E6%9C%9B%E8%BF%9C%E9%95%9C%E4%B8%AD%E6%9C%80%E9%AB%98%E7%9A%84%E6%B5%B7%E6%8B%94.md">望远镜中最高的海拔</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 184</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20184.%20%E8%AE%BE%E8%AE%A1%E8%87%AA%E5%8A%A9%E7%BB%93%E7%AE%97%E7%B3%BB%E7%BB%9F/LCR%20184.%20%E8%AE%BE%E8%AE%A1%E8%87%AA%E5%8A%A9%E7%BB%93%E7%AE%97%E7%B3%BB%E7%BB%9F.md">设计自助结算系统</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 185</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20185.%20%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C%E6%A6%82%E7%8E%87/LCR%20185.%20%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C%E6%A6%82%E7%8E%87.md">统计结果概率</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 186</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20186.%20%E6%96%87%E7%89%A9%E6%9C%9D%E4%BB%A3%E5%88%A4%E6%96%AD/LCR%20186.%20%E6%96%87%E7%89%A9%E6%9C%9D%E4%BB%A3%E5%88%A4%E6%96%AD.md">文物朝代判断</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 187</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20187.%20%E7%A0%B4%E5%86%B0%E6%B8%B8%E6%88%8F/LCR%20187.%20%E7%A0%B4%E5%86%B0%E6%B8%B8%E6%88%8F.md">破冰游戏</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 188</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20188.%20%E4%B9%B0%E5%8D%96%E8%8A%AF%E7%89%87%E7%9A%84%E6%9C%80%E4%BD%B3%E6%97%B6%E6%9C%BA/LCR%20188.%20%E4%B9%B0%E5%8D%96%E8%8A%AF%E7%89%87%E7%9A%84%E6%9C%80%E4%BD%B3%E6%97%B6%E6%9C%BA.md">买卖芯片的最佳时机</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 189</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20189.%20%E8%AE%BE%E8%AE%A1%E6%9C%BA%E6%A2%B0%E7%B4%AF%E5%8A%A0%E5%99%A8/LCR%20189.%20%E8%AE%BE%E8%AE%A1%E6%9C%BA%E6%A2%B0%E7%B4%AF%E5%8A%A0%E5%99%A8.md">设计机械累加器</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 190</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20190.%20%E5%8A%A0%E5%AF%86%E8%BF%90%E7%AE%97/LCR%20190.%20%E5%8A%A0%E5%AF%86%E8%BF%90%E7%AE%97.md">加密运算</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 191</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20191.%20%E6%8C%89%E8%A7%84%E5%88%99%E8%AE%A1%E7%AE%97%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C/LCR%20191.%20%E6%8C%89%E8%A7%84%E5%88%99%E8%AE%A1%E7%AE%97%E7%BB%9F%E8%AE%A1%E7%BB%93%E6%9E%9C.md">按规则计算统计结果</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 192</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20192.%20%E6%8A%8A%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BD%AC%E6%8D%A2%E6%88%90%E6%95%B4%E6%95%B0%20(atoi)/LCR%20192.%20%E6%8A%8A%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BD%AC%E6%8D%A2%E6%88%90%E6%95%B4%E6%95%B0%20(atoi).md">把字符串转换成整数 (atoi)</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 193</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20193.%20%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E7%9A%84%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88/LCR%20193.%20%E4%BA%8C%E5%8F%89%E6%90%9C%E7%B4%A2%E6%A0%91%E7%9A%84%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88.md">二叉搜索树的最近公共祖先</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 194</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Classic/LCR%20194.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88/LCR%20194.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88.md">二叉树的最近公共祖先</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+  </tbody>
+</table>
+
+### 剑指 Offer（专项突破 50 题）
+
+<table>
+  <thead>
+    <tr>
+      <th align="center" valign="middle">题号</th>
+      <th align="left" valign="middle">题目</th>
+      <th align="center" valign="middle">难度</th>
+      <th align="center" valign="middle">C</th>
+      <th align="center" valign="middle">Java</th>
+      <th align="center" valign="middle">Python</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">LCR 001</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20001.%20%E4%B8%A4%E6%95%B0%E7%9B%B8%E9%99%A4/LCR%20001.%20%E4%B8%A4%E6%95%B0%E7%9B%B8%E9%99%A4.md">两数相除</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 002</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20002.%20%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%B1%82%E5%92%8C/LCR%20002.%20%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%B1%82%E5%92%8C.md">二进制求和</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 003</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20003.%20%E6%AF%94%E7%89%B9%E4%BD%8D%E8%AE%A1%E6%95%B0/LCR%20003.%20%E6%AF%94%E7%89%B9%E4%BD%8D%E8%AE%A1%E6%95%B0.md">比特位计数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 004</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20004.%20%E5%8F%AA%E5%87%BA%E7%8E%B0%E4%B8%80%E6%AC%A1%E7%9A%84%E6%95%B0%E5%AD%97%20II/LCR%20004.%20%E5%8F%AA%E5%87%BA%E7%8E%B0%E4%B8%80%E6%AC%A1%E7%9A%84%E6%95%B0%E5%AD%97%20II.md">只出现一次的数字 II</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 005</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20005.%20%E6%9C%80%E5%A4%A7%E5%8D%95%E8%AF%8D%E9%95%BF%E5%BA%A6%E4%B9%98%E7%A7%AF/LCR%20005.%20%E6%9C%80%E5%A4%A7%E5%8D%95%E8%AF%8D%E9%95%BF%E5%BA%A6%E4%B9%98%E7%A7%AF.md">最大单词长度乘积</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 006</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20006.%20%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C%20II%20-%20%E8%BE%93%E5%85%A5%E6%9C%89%E5%BA%8F%E6%95%B0%E7%BB%84/LCR%20006.%20%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C%20II%20-%20%E8%BE%93%E5%85%A5%E6%9C%89%E5%BA%8F%E6%95%B0%E7%BB%84.md">两数之和 II - 输入有序数组</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 007</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20007.%20%E4%B8%89%E6%95%B0%E4%B9%8B%E5%92%8C/LCR%20007.%20%E4%B8%89%E6%95%B0%E4%B9%8B%E5%92%8C.md">三数之和</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 008</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20008.%20%E9%95%BF%E5%BA%A6%E6%9C%80%E5%B0%8F%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84/LCR%20008.%20%E9%95%BF%E5%BA%A6%E6%9C%80%E5%B0%8F%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84.md">长度最小的子数组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 009</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20009.%20%E4%B9%98%E7%A7%AF%E5%B0%8F%E4%BA%8E%20K%20%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84/LCR%20009.%20%E4%B9%98%E7%A7%AF%E5%B0%8F%E4%BA%8E%20K%20%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84.md">乘积小于 K 的子数组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 010</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20010.%20%E5%92%8C%E4%B8%BA%20K%20%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84/LCR%20010.%20%E5%92%8C%E4%B8%BA%20K%20%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84.md">和为 K 的子数组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 011</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20011.%20%E8%BF%9E%E7%BB%AD%E6%95%B0%E7%BB%84/LCR%20011.%20%E8%BF%9E%E7%BB%AD%E6%95%B0%E7%BB%84.md">连续数组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 012</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20012.%20%E5%AF%BB%E6%89%BE%E6%95%B0%E7%BB%84%E7%9A%84%E4%B8%AD%E5%BF%83%E4%B8%8B%E6%A0%87/LCR%20012.%20%E5%AF%BB%E6%89%BE%E6%95%B0%E7%BB%84%E7%9A%84%E4%B8%AD%E5%BF%83%E4%B8%8B%E6%A0%87.md">寻找数组的中心下标</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 013</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20013.%20%E4%BA%8C%E7%BB%B4%E5%8C%BA%E5%9F%9F%E5%92%8C%E6%A3%80%E7%B4%A2%20-%20%E7%9F%A9%E9%98%B5%E4%B8%8D%E5%8F%AF%E5%8F%98/LCR%20013.%20%E4%BA%8C%E7%BB%B4%E5%8C%BA%E5%9F%9F%E5%92%8C%E6%A3%80%E7%B4%A2%20-%20%E7%9F%A9%E9%98%B5%E4%B8%8D%E5%8F%AF%E5%8F%98.md">二维区域和检索 - 矩阵不可变</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 014</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20014.%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E6%8E%92%E5%88%97/LCR%20014.%20%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E6%8E%92%E5%88%97.md">字符串的排列</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 015</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20015.%20%E6%89%BE%E5%88%B0%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E6%89%80%E6%9C%89%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D/LCR%20015.%20%E6%89%BE%E5%88%B0%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E6%89%80%E6%9C%89%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D.md">找到字符串中所有字母异位词</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 016</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20016.%20%E6%97%A0%E9%87%8D%E5%A4%8D%E5%AD%97%E7%AC%A6%E7%9A%84%E6%9C%80%E9%95%BF%E5%AD%90%E4%B8%B2/LCR%20016.%20%E6%97%A0%E9%87%8D%E5%A4%8D%E5%AD%97%E7%AC%A6%E7%9A%84%E6%9C%80%E9%95%BF%E5%AD%90%E4%B8%B2.md">无重复字符的最长子串</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 017</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20017.%20%E6%9C%80%E5%B0%8F%E8%A6%86%E7%9B%96%E5%AD%90%E4%B8%B2/LCR%20017.%20%E6%9C%80%E5%B0%8F%E8%A6%86%E7%9B%96%E5%AD%90%E4%B8%B2.md">最小覆盖子串</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 018</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20018.%20%E9%AA%8C%E8%AF%81%E5%9B%9E%E6%96%87%E4%B8%B2/LCR%20018.%20%E9%AA%8C%E8%AF%81%E5%9B%9E%E6%96%87%E4%B8%B2.md">验证回文串</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 019</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20019.%20%E9%AA%8C%E8%AF%81%E5%9B%9E%E6%96%87%E4%B8%B2%20II/LCR%20019.%20%E9%AA%8C%E8%AF%81%E5%9B%9E%E6%96%87%E4%B8%B2%20II.md">验证回文串 II</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 020</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20020.%20%E5%9B%9E%E6%96%87%E5%AD%90%E4%B8%B2/LCR%20020.%20%E5%9B%9E%E6%96%87%E5%AD%90%E4%B8%B2.md">回文子串</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 021</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20021.%20%E5%88%A0%E9%99%A4%E9%93%BE%E8%A1%A8%E7%9A%84%E5%80%92%E6%95%B0%E7%AC%AC%20N%20%E4%B8%AA%E7%BB%93%E7%82%B9/LCR%20021.%20%E5%88%A0%E9%99%A4%E9%93%BE%E8%A1%A8%E7%9A%84%E5%80%92%E6%95%B0%E7%AC%AC%20N%20%E4%B8%AA%E7%BB%93%E7%82%B9.md">删除链表的倒数第 N 个结点</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 022</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20022.%20%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8%20II/LCR%20022.%20%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8%20II.md">环形链表 II</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 023</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20023.%20%E7%9B%B8%E4%BA%A4%E9%93%BE%E8%A1%A8/LCR%20023.%20%E7%9B%B8%E4%BA%A4%E9%93%BE%E8%A1%A8.md">相交链表</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 024</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20024.%20%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/LCR%20024.%20%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8.md">反转链表</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 025</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20025.%20%E4%B8%A4%E6%95%B0%E7%9B%B8%E5%8A%A0%20II/LCR%20025.%20%E4%B8%A4%E6%95%B0%E7%9B%B8%E5%8A%A0%20II.md">两数相加 II</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 026</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20026.%20%E9%87%8D%E6%8E%92%E9%93%BE%E8%A1%A8/LCR%20026.%20%E9%87%8D%E6%8E%92%E9%93%BE%E8%A1%A8.md">重排链表</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 027</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20027.%20%E5%9B%9E%E6%96%87%E9%93%BE%E8%A1%A8/LCR%20027.%20%E5%9B%9E%E6%96%87%E9%93%BE%E8%A1%A8.md">回文链表</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 028</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20028.%20%E6%89%81%E5%B9%B3%E5%8C%96%E5%A4%9A%E7%BA%A7%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8/LCR%20028.%20%E6%89%81%E5%B9%B3%E5%8C%96%E5%A4%9A%E7%BA%A7%E5%8F%8C%E5%90%91%E9%93%BE%E8%A1%A8.md">扁平化多级双向链表</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 029</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20029.%20%E5%BE%AA%E7%8E%AF%E6%9C%89%E5%BA%8F%E5%88%97%E8%A1%A8%E7%9A%84%E6%8F%92%E5%85%A5/LCR%20029.%20%E5%BE%AA%E7%8E%AF%E6%9C%89%E5%BA%8F%E5%88%97%E8%A1%A8%E7%9A%84%E6%8F%92%E5%85%A5.md">循环有序列表的插入</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 030</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20030.%20O(1)%20%E6%97%B6%E9%97%B4%E6%8F%92%E5%85%A5%E3%80%81%E5%88%A0%E9%99%A4%E5%92%8C%E8%8E%B7%E5%8F%96%E9%9A%8F%E6%9C%BA%E5%85%83%E7%B4%A0/LCR%20030.%20O(1)%20%E6%97%B6%E9%97%B4%E6%8F%92%E5%85%A5%E3%80%81%E5%88%A0%E9%99%A4%E5%92%8C%E8%8E%B7%E5%8F%96%E9%9A%8F%E6%9C%BA%E5%85%83%E7%B4%A0.md">O(1) 时间插入、删除和获取随机元素</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 031</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20031.%20LRU%20%E7%BC%93%E5%AD%98/LCR%20031.%20LRU%20%E7%BC%93%E5%AD%98.md">LRU 缓存</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 032</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20032.%20%E6%9C%89%E6%95%88%E7%9A%84%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D/LCR%20032.%20%E6%9C%89%E6%95%88%E7%9A%84%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D.md">有效的字母异位词</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 033</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20033.%20%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D%E5%88%86%E7%BB%84/LCR%20033.%20%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D%E5%88%86%E7%BB%84.md">字母异位词分组</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 034</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20034.%20%E9%AA%8C%E8%AF%81%E5%A4%96%E6%98%9F%E8%AF%AD%E8%AF%8D%E5%85%B8/LCR%20034.%20%E9%AA%8C%E8%AF%81%E5%A4%96%E6%98%9F%E8%AF%AD%E8%AF%8D%E5%85%B8.md">验证外星语词典</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 035</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20035.%20%E6%9C%80%E5%B0%8F%E6%97%B6%E9%97%B4%E5%B7%AE/LCR%20035.%20%E6%9C%80%E5%B0%8F%E6%97%B6%E9%97%B4%E5%B7%AE.md">最小时间差</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 036</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20036.%20%E9%80%86%E6%B3%A2%E5%85%B0%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B1%82%E5%80%BC/LCR%20036.%20%E9%80%86%E6%B3%A2%E5%85%B0%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B1%82%E5%80%BC.md">逆波兰表达式求值</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 037</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20037.%20%E8%A1%8C%E6%98%9F%E7%A2%B0%E6%92%9E/LCR%20037.%20%E8%A1%8C%E6%98%9F%E7%A2%B0%E6%92%9E.md">行星碰撞</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 038</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20038.%20%E6%AF%8F%E6%97%A5%E6%B8%A9%E5%BA%A6/LCR%20038.%20%E6%AF%8F%E6%97%A5%E6%B8%A9%E5%BA%A6.md">每日温度</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 039</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20039.%20%E6%9F%B1%E7%8A%B6%E5%9B%BE%E4%B8%AD%E6%9C%80%E5%A4%A7%E7%9A%84%E7%9F%A9%E5%BD%A2/LCR%20039.%20%E6%9F%B1%E7%8A%B6%E5%9B%BE%E4%B8%AD%E6%9C%80%E5%A4%A7%E7%9A%84%E7%9F%A9%E5%BD%A2.md">柱状图中最大的矩形</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 040</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20040.%20%E6%9C%80%E5%A4%A7%E7%9F%A9%E5%BD%A2/LCR%20040.%20%E6%9C%80%E5%A4%A7%E7%9F%A9%E5%BD%A2.md">最大矩形</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 041</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20041.%20%E6%95%B0%E6%8D%AE%E6%B5%81%E4%B8%AD%E7%9A%84%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%9D%87%E5%80%BC/LCR%20041.%20%E6%95%B0%E6%8D%AE%E6%B5%81%E4%B8%AD%E7%9A%84%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%9D%87%E5%80%BC.md">数据流中的移动平均值</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 042</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20042.%20%E6%9C%80%E8%BF%91%E7%9A%84%E8%AF%B7%E6%B1%82%E6%AC%A1%E6%95%B0/LCR%20042.%20%E6%9C%80%E8%BF%91%E7%9A%84%E8%AF%B7%E6%B1%82%E6%AC%A1%E6%95%B0.md">最近的请求次数</a></td>
+      <td align="center" valign="middle">简单</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 043</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20043.%20%E5%AE%8C%E5%85%A8%E4%BA%8C%E5%8F%89%E6%A0%91%E6%8F%92%E5%85%A5%E5%99%A8/LCR%20043.%20%E5%AE%8C%E5%85%A8%E4%BA%8C%E5%8F%89%E6%A0%91%E6%8F%92%E5%85%A5%E5%99%A8.md">完全二叉树插入器</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 044</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20044.%20%E5%9C%A8%E6%AF%8F%E4%B8%AA%E6%A0%91%E8%A1%8C%E4%B8%AD%E6%89%BE%E6%9C%80%E5%A4%A7%E5%80%BC/LCR%20044.%20%E5%9C%A8%E6%AF%8F%E4%B8%AA%E6%A0%91%E8%A1%8C%E4%B8%AD%E6%89%BE%E6%9C%80%E5%A4%A7%E5%80%BC.md">在每个树行中找最大值</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 045</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20045.%20%E6%89%BE%E6%A0%91%E5%B7%A6%E4%B8%8B%E8%A7%92%E7%9A%84%E5%80%BC/LCR%20045.%20%E6%89%BE%E6%A0%91%E5%B7%A6%E4%B8%8B%E8%A7%92%E7%9A%84%E5%80%BC.md">找树左下角的值</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 046</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20046.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%8F%B3%E8%A7%86%E5%9B%BE/LCR%20046.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%8F%B3%E8%A7%86%E5%9B%BE.md">二叉树的右视图</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 047</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20047.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E5%89%AA%E6%9E%9D/LCR%20047.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E5%89%AA%E6%9E%9D.md">二叉树剪枝</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 048</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20048.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8E%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96/LCR%20048.%20%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8E%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96.md">二叉树的序列化与反序列化</a></td>
+      <td align="center" valign="middle">困难</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 049</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20049.%20%E6%B1%82%E6%A0%B9%E8%8A%82%E7%82%B9%E5%88%B0%E5%8F%B6%E8%8A%82%E7%82%B9%E6%95%B0%E5%AD%97%E4%B9%8B%E5%92%8C/LCR%20049.%20%E6%B1%82%E6%A0%B9%E8%8A%82%E7%82%B9%E5%88%B0%E5%8F%B6%E8%8A%82%E7%82%B9%E6%95%B0%E5%AD%97%E4%B9%8B%E5%92%8C.md">求根节点到叶节点数字之和</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle">LCR 050</td>
+      <td align="left" valign="middle"><a href="SwordFingerOffer/Special/LCR%20050.%20%E8%B7%AF%E5%BE%84%E6%80%BB%E5%92%8C%20III/LCR%20050.%20%E8%B7%AF%E5%BE%84%E6%80%BB%E5%92%8C%20III.md">路径总和 III</a></td>
+      <td align="center" valign="middle">中等</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+<td align="center" valign="middle">—</td>
+    </tr>
+  </tbody>
+</table>
+
 ### 华为机试
 
 <table>
@@ -3944,7 +4992,7 @@ Algorithm-Library/
 
 ## 四、代码约定
 
-- **LeetCode**：`class Solution`，只保留方法实现，不做输入输出
+- **LeetCode经典 / 剑指 Offer**：`class Solution`，只保留方法实现，不做输入输出
 - **华为机试**：`public class Main` + `main` 方法，面向 stdin / stdout
 - 同一题的不同语言实现互不影响，放在各自的 `C/`、`Java/`、`Python/` 目录
 - 每个 `.java` 文件顶部注明创建者、日期与题目链接
@@ -3964,9 +5012,9 @@ java Main
 
 路径和文件名含空格与中文，命令里需要加引号。
 
-### LeetCode
+### LeetCode经典 / 剑指 Offer
 
-`Java/` 目录下是 `Solution` 类，没有 `main`：
+`LeetCode/` 与 `SwordFingerOffer/` 的 `Java/` 目录下都是 `Solution` 类，没有 `main`：
 
 1. 用 IntelliJ IDEA 打开单个文件
 2. 在测试类或临时 `main` 中构造输入并调用对应方法
@@ -3977,6 +5025,7 @@ JDK 8 及以上即可（其中一版 HJ2 解法用到了 Stream）。
 ## 六、说明
 
 - LeetCode 题面从 leetcode.com 抓取英文原文，版权归 LeetCode 所有，仅作学习索引，以原站最新表述为准
+- 剑指 Offer 题面来自 LeetCode 中国站（现编号 LCR 001–050、120–194），版权归 LeetCode 所有，仅作学习索引
 - 华为题面来自公开机试题整理，中文表述
 - 题目会持续补充，解法优先保证「能讲清楚」，其次才是代码长度
 - 仓库没有引入测试框架，验证以「本地编译 + 手动用例」为主

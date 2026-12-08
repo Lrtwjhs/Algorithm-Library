@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/banner.png?v=sf125" alt="Algorithm Library" width="100%">
+  <img src="docs/screenshots/banner.png?v=sf125c" alt="Algorithm Library" width="100%">
 </p>
 
 <h1 align="center">Algorithm Library</h1>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-8%2B-B07219?logo=openjdk&logoColor=white" alt="Java 8+">
-  <img src="https://img.shields.io/badge/LeetCode-%E7%BB%8F%E5%85%B8-FFA116?logo=leetcode&logoColor=white" alt="LeetCode经典">
+  <img src="https://img.shields.io/badge/LeetCode%20%E7%BB%8F%E5%85%B8-FFA116?logo=leetcode&logoColor=white" alt="LeetCode 经典">
   <img src="https://img.shields.io/badge/%E5%89%91%E6%8C%87%20Offer-125%20%E9%A2%98-6B5B95" alt="剑指 Offer 125 题">
   <img src="https://img.shields.io/badge/%E5%8D%8E%E4%B8%BA%E6%9C%BA%E8%AF%95-%E9%A2%98%E8%A7%A3-B03A2E" alt="华为机试题解">
   <img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-C%20%2F%20Java%20%2F%20Python-3F6C5B" alt="C / Java / Python">
@@ -58,7 +58,7 @@ Algorithm-Library/
 
 ## 三、题解索引
 
-### LeetCode经典
+### LeetCode 经典
 
 <table>
   <thead>
@@ -4992,7 +4992,7 @@ Algorithm-Library/
 
 ## 四、代码约定
 
-- **LeetCode经典 / 剑指 Offer**：`class Solution`，只保留方法实现，不做输入输出
+- **LeetCode 经典 / 剑指 Offer**：`class Solution`，只保留方法实现，不做输入输出
 - **华为机试**：`public class Main` + `main` 方法，面向 stdin / stdout
 - 同一题的不同语言实现互不影响，放在各自的 `C/`、`Java/`、`Python/` 目录
 - 每个 `.java` 文件顶部注明创建者、日期与题目链接
@@ -5012,7 +5012,7 @@ java Main
 
 路径和文件名含空格与中文，命令里需要加引号。
 
-### LeetCode经典 / 剑指 Offer
+### LeetCode 经典 / 剑指 Offer
 
 `LeetCode/` 与 `SwordFingerOffer/` 的 `Java/` 目录下都是 `Solution` 类，没有 `main`：
 
